@@ -1,7 +1,7 @@
 # GRACE
 A novel system for accelerating the reconstruction and overall update process on PMA-based dynamic graph processing systems. GRACE has been integrated into three existing systems: PPCSR(https://github.com/domargan/parallel-packed-csr), Terrace(https://github.com/PASSIONLab/terrace), and VCSR(https://github.com/DIR-LAB/VCSR).
 
-Submission: This paper has been submitted to ICDE26: "GRACE: Alleviating Reconstruction Cost in Dynamic Graph Processing Systems"
+Submission: This paper was submitted to ICDE26: "GRACE: Alleviating Reconstruction Cost in Dynamic Graph Processing Systems"
 
 # Authors
 * Hongru Gao
