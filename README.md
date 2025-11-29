@@ -4,7 +4,7 @@ A novel system for accelerating the reconstruction and overall update process on
 Submission: This paper was submitted to ICDE26: "GRACE: Alleviating Reconstruction Cost in Dynamic Graph Processing Systems"
 
 # Authors
-* Hongru Gao
+* Hongru Gao  lyllyllyl
 
 # References
 <a id="1">[1]</a>
